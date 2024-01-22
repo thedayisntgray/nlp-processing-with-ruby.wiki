@@ -1,8 +1,11 @@
-Welcome to the nlp-processing-with-ruby wiki!
+# Natural Language Processing with Torch.rb
+
+
+## Welcome to the nlp-processing-with-ruby wiki!
 
 This wiki will be loosely based off of [Natural Language Processing with PyTorch](https://www.oreilly.com/library/view/natural-language-processing/9781491978221/) and potentially [this repo](https://github.com/rguthrie3/DeepLearningForNLPInPytorch).
 
-Motivation:
+### Motivation:
 
 For some time I've been wondering, why not do ML in Ruby? For big businesses and startups the answer is likely one of pragmatism. Python is one of the most utilized languages when it comes to building ML models. For me this has been a call to curiosity.
 
